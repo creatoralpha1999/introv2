@@ -1,0 +1,127 @@
+!DOCTYPE html
+html lang=en
+head
+  meta charset=UTF-8 
+  meta name=viewport content=width=device-width, initial-scale=1.0 
+  titleSachin Karki — System Analyst & Full-Stack Developertitle
+  style
+    body {
+      margin 0;
+      font-family Inter, sans-serif;
+      background #0d0d12;
+      color #eaeaea;
+      line-height 1.6;
+    }
+
+    .container {
+      max-width 900px;
+      margin auto;
+      padding 40px 20px;
+    }
+
+    header {
+      text-align center;
+      padding 120px 20px 80px;
+    }
+
+    h1 {
+      font-size 3rem;
+      margin-bottom 10px;
+      background linear-gradient(90deg, #61dafb, #b084f7);
+      -webkit-background-clip text;
+      -webkit-text-fill-color transparent;
+    }
+
+    h2 {
+      font-size 1.2rem;
+      font-weight 400;
+      color #9ea0a8;
+    }
+
+    .section-title {
+      font-size 1.6rem;
+      border-left 4px solid #61dafb;
+      padding-left 10px;
+      margin-top 60px;
+      margin-bottom 20px;
+    }
+
+    .skills-grid {
+      display grid;
+      grid-template-columns repeat(auto-fit, minmax(250px, 1fr));
+      gap 20px;
+    }
+
+    .skill-card {
+      background #1a1a22;
+      padding 20px;
+      border-radius 10px;
+      border 1px solid #2e2e39;
+    }
+
+    footer {
+      margin-top 80px;
+      text-align center;
+      padding 40px;
+      color #7a7a88;
+    }
+  style
+head
+body
+  header
+    h1Sachin Karkih1
+    h2System Analyst • Full-Stack Developer • Tech Mentorh2
+  header
+
+  div class=container
+
+    div class=about
+      h3 class=section-titleAbout Meh3
+      p
+        I’m a Bachelor of Information Technology graduate from Federation University, currently working as a System Analyst. I solve systems problems, optimise workflows, and design tech solutions — but my passion is building. I love full-stack development, experimenting with modern frameworks, and creating tools that actually make life easier.
+      p
+      p
+        Outside work, I run mentoring and coaching sessions to support students and emerging developers in their tech journey.
+      p
+    div
+
+    div class=skills
+      h3 class=section-titleTechnical Skillsh3
+      div class=skills-grid
+        div class=skill-card
+          h4Frontendh4
+          pReact, Next.js, TailwindCSS, JavaScript, TypeScriptp
+        div
+        div class=skill-card
+          h4Backendh4
+          pNode.js, Express, Python, Django, REST APIsp
+        div
+        div class=skill-card
+          h4Cloud & Deploymenth4
+          pVercel, Netlify, Firebase, Render, GitHub Pages, Dockerp
+        div
+        div class=skill-card
+          h4Otherh4
+          pSystem Analysis, Mentoring, CICD, Database Designp
+        div
+      div
+    div
+
+    div class=projects
+      h3 class=section-titleWhat I'm Buildingh3
+      p
+        I love exploring new ideas — from web apps to automation tools. Projects I’m currently working on include
+      p
+      ul
+        liFull-stack sign-in system for contractors and visitorsli
+        liHistory-focused YouTube project using AI-assisted visualsli
+        liPersonal portfolio and tech learning toolsli
+      ul
+    div
+  div
+
+  footer
+    © 2025 Sachin Karki · Built with passion and caffeine
+  footer
+body
+html
